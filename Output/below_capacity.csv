@@ -1,0 +1,26 @@
+EmployeeID,Name,Region,Project,Role,WorkType,Week,CapacityHours,ActualHours,TasksCompleted,Status,CostPerHour,WeekNumber,HoursVariance,Utilization,OverCapacity
+E002,Ravi,South,ProjectA,Tester,Contractor,W1,40,38,10,Completed,18,1,-2,0.95,0
+E004,Meena,East,ProjectC,Analyst,Full-Time,W1,40,35,9,In Progress,22,1,-5,0.875,0
+E006,Sara,South,ProjectA,Tester,Full-Time,W1,40,30,8,Blocked,20,1,-10,0.75,0
+E008,Priya,East,ProjectC,Developer,Full-Time,W1,40,39,10,Completed,21,1,-1,0.975,0
+E010,Neha,South,ProjectA,Analyst,Full-Time,W1,40,36,9,In Progress,23,1,-4,0.9,0
+E012,Ravi,South,ProjectA,Tester,Contractor,W2,40,37,9,Completed,18,2,-3,0.925,0
+E014,Meena,East,ProjectC,Analyst,Full-Time,W2,40,34,8,In Progress,22,2,-6,0.85,0
+E016,Sara,South,ProjectA,Tester,Full-Time,W2,40,32,7,Blocked,20,2,-8,0.8,0
+E018,Priya,East,ProjectC,Developer,Full-Time,W2,40,38,10,Completed,21,2,-2,0.95,0
+E020,Neha,South,ProjectA,Analyst,Full-Time,W2,40,35,8,In Progress,23,2,-5,0.875,0
+E022,Ravi,South,ProjectA,Tester,Contractor,W3,40,36,9,Completed,18,3,-4,0.9,0
+E024,Meena,East,ProjectC,Analyst,Full-Time,W3,40,33,7,In Progress,22,3,-7,0.825,0
+E026,Sara,South,ProjectA,Tester,Full-Time,W3,40,31,7,Blocked,20,3,-9,0.775,0
+E028,Priya,East,ProjectC,Developer,Full-Time,W3,40,37,9,Completed,21,3,-3,0.925,0
+E030,Neha,South,ProjectA,Analyst,Full-Time,W3,40,34,8,In Progress,23,3,-6,0.85,0
+E032,Ravi,South,ProjectA,Tester,Contractor,W4,40,35,8,Completed,18,4,-5,0.875,0
+E034,Meena,East,ProjectC,Analyst,Full-Time,W4,40,32,7,In Progress,22,4,-8,0.8,0
+E036,Sara,South,ProjectA,Tester,Full-Time,W4,40,30,6,Blocked,20,4,-10,0.75,0
+E038,Priya,East,ProjectC,Developer,Full-Time,W4,40,36,9,Completed,21,4,-4,0.9,0
+E040,Neha,South,ProjectA,Analyst,Full-Time,W4,40,33,7,In Progress,23,4,-7,0.825,0
+E042,Ravi,South,ProjectA,Tester,Contractor,W5,40,34,8,Completed,18,5,-6,0.85,0
+E044,Meena,East,ProjectC,Analyst,Full-Time,W5,40,31,6,In Progress,22,5,-9,0.775,0
+E046,Sara,South,ProjectA,Tester,Full-Time,W5,40,29,6,Blocked,20,5,-11,0.725,0
+E048,Priya,East,ProjectC,Developer,Full-Time,W5,40,35,8,Completed,21,5,-5,0.875,0
+E050,Neha,South,ProjectA,Analyst,Full-Time,W5,40,32,7,In Progress,23,5,-8,0.8,0

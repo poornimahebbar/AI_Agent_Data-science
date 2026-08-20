@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+Logistic Regression,0.7,0.6,0.8,0.6666666666666666,0.9279999999999999

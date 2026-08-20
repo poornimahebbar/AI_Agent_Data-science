@@ -1,0 +1,51 @@
+﻿EmployeeID,Name,Region,Project,Role,WorkType,Week,CapacityHours,ActualHours,TasksCompleted,Status,CostPerHour
+E001,Asha,South,ProjectA,Developer,Full-Time,W1,40,42,12,Completed,20
+E002,Ravi,South,ProjectA,Tester,Contractor,W1,40,38,10,Completed,18
+E003,John,North,ProjectB,Developer,Contractor,W1,40,45,14,Completed,25
+E004,Meena,East,ProjectC,Analyst,Full-Time,W1,40,35,9,In Progress,22
+E005,Arjun,West,ProjectD,Developer,Contractor,W1,40,50,16,Completed,28
+E006,Sara,South,ProjectA,Tester,Full-Time,W1,40,30,8,Blocked,20
+E007,David,North,ProjectB,Analyst,Contractor,W1,40,42,11,Completed,24
+E008,Priya,East,ProjectC,Developer,Full-Time,W1,40,39,10,Completed,21
+E009,Manoj,West,ProjectD,Tester,Contractor,W1,40,44,13,Completed,19
+E010,Neha,South,ProjectA,Analyst,Full-Time,W1,40,36,9,In Progress,23
+E011,Asha,South,ProjectA,Developer,Full-Time,W2,40,41,11,Completed,20
+E012,Ravi,South,ProjectA,Tester,Contractor,W2,40,37,9,Completed,18
+E013,John,North,ProjectB,Developer,Contractor,W2,40,48,15,Completed,25
+E014,Meena,East,ProjectC,Analyst,Full-Time,W2,40,34,8,In Progress,22
+E015,Arjun,West,ProjectD,Developer,Contractor,W2,40,52,17,Completed,28
+E016,Sara,South,ProjectA,Tester,Full-Time,W2,40,32,7,Blocked,20
+E017,David,North,ProjectB,Analyst,Contractor,W2,40,43,12,Completed,24
+E018,Priya,East,ProjectC,Developer,Full-Time,W2,40,38,10,Completed,21
+E019,Manoj,West,ProjectD,Tester,Contractor,W2,40,46,14,Completed,19
+E020,Neha,South,ProjectA,Analyst,Full-Time,W2,40,35,8,In Progress,23
+E021,Asha,South,ProjectA,Developer,Full-Time,W3,40,43,12,Completed,20
+E022,Ravi,South,ProjectA,Tester,Contractor,W3,40,36,9,Completed,18
+E023,John,North,ProjectB,Developer,Contractor,W3,40,47,14,Completed,25
+E024,Meena,East,ProjectC,Analyst,Full-Time,W3,40,33,7,In Progress,22
+E025,Arjun,West,ProjectD,Developer,Contractor,W3,40,51,16,Completed,28
+E026,Sara,South,ProjectA,Tester,Full-Time,W3,40,31,7,Blocked,20
+E027,David,North,ProjectB,Analyst,Contractor,W3,40,44,12,Completed,24
+E028,Priya,East,ProjectC,Developer,Full-Time,W3,40,37,9,Completed,21
+E029,Manoj,West,ProjectD,Tester,Contractor,W3,40,45,13,Completed,19
+E030,Neha,South,ProjectA,Analyst,Full-Time,W3,40,34,8,In Progress,23
+E031,Asha,South,ProjectA,Developer,Full-Time,W4,40,42,11,Completed,20
+E032,Ravi,South,ProjectA,Tester,Contractor,W4,40,35,8,Completed,18
+E033,John,North,ProjectB,Developer,Contractor,W4,40,46,14,Completed,25
+E034,Meena,East,ProjectC,Analyst,Full-Time,W4,40,32,7,In Progress,22
+E035,Arjun,West,ProjectD,Developer,Contractor,W4,40,50,15,Completed,28
+E036,Sara,South,ProjectA,Tester,Full-Time,W4,40,30,6,Blocked,20
+E037,David,North,ProjectB,Analyst,Contractor,W4,40,42,11,Completed,24
+E038,Priya,East,ProjectC,Developer,Full-Time,W4,40,36,9,Completed,21
+E039,Manoj,West,ProjectD,Tester,Contractor,W4,40,44,12,Completed,19
+E040,Neha,South,ProjectA,Analyst,Full-Time,W4,40,33,7,In Progress,23
+E041,Asha,South,ProjectA,Developer,Full-Time,W5,40,41,11,Completed,20
+E042,Ravi,South,ProjectA,Tester,Contractor,W5,40,34,8,Completed,18
+E043,John,North,ProjectB,Developer,Contractor,W5,40,45,13,Completed,25
+E044,Meena,East,ProjectC,Analyst,Full-Time,W5,40,31,6,In Progress,22
+E045,Arjun,West,ProjectD,Developer,Contractor,W5,40,49,15,Completed,28
+E046,Sara,South,ProjectA,Tester,Full-Time,W5,40,29,6,Blocked,20
+E047,David,North,ProjectB,Analyst,Contractor,W5,40,41,10,Completed,24
+E048,Priya,East,ProjectC,Developer,Full-Time,W5,40,35,8,Completed,21
+E049,Manoj,West,ProjectD,Tester,Contractor,W5,40,43,12,Completed,19
+E050,Neha,South,ProjectA,Analyst,Full-Time,W5,40,32,7,In Progress,23

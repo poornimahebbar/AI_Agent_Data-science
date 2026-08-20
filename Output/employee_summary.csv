@@ -1,0 +1,11 @@
+Name,WorkType,AvgActualHours,AvgCapacityHours,AvgCostPerHour,TotalHours,OverCapacityRate
+Arjun,Contractor,50.4,40.0,28.0,252,1.0
+Asha,Full-Time,41.8,40.0,20.0,209,1.0
+David,Contractor,42.4,40.0,24.0,212,1.0
+John,Contractor,46.2,40.0,25.0,231,1.0
+Manoj,Contractor,44.4,40.0,19.0,222,1.0
+Meena,Full-Time,33.0,40.0,22.0,165,0.0
+Neha,Full-Time,34.0,40.0,23.0,170,0.0
+Priya,Full-Time,37.0,40.0,21.0,185,0.0
+Ravi,Contractor,36.0,40.0,18.0,180,0.0
+Sara,Full-Time,30.4,40.0,20.0,152,0.0
